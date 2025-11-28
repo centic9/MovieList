@@ -1,0 +1,42 @@
+﻿<?xml version="1.0"?>
+<!-- <!DOCTYPE Tags SYSTEM "matroskatags.dtd"> -->
+<Tags>
+  <Tag>
+    <Targets />
+    <Simple>
+      <Name>CREATION_TIME</Name>
+      <String>2017-03-31T17:36:35Z</String>
+    </Simple>
+    <Simple>
+      <Name>ENCODER</Name>
+      <String>Lavf56.40.101</String>
+    </Simple>
+  </Tag>
+  <Tag>
+    <Targets>
+      <TrackUID>2</TrackUID>
+    </Targets>
+    <Simple>
+      <Name>LANGUAGE</Name>
+      <String>ger</String>
+    </Simple>
+  </Tag>
+  <Tag>
+    <Targets>
+      <TrackUID>1</TrackUID>
+    </Targets>
+    <Simple>
+      <Name>DURATION</Name>
+      <String>02:35:03,541000000</String>
+    </Simple>
+  </Tag>
+  <Tag>
+    <Targets>
+      <TrackUID>2</TrackUID>
+    </Targets>
+    <Simple>
+      <Name>DURATION</Name>
+      <String>02:35:03,466000000</String>
+    </Simple>
+  </Tag>
+</Tags>
