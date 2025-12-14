@@ -8,6 +8,7 @@ import org.apache.commons.io.IOUtils;
 import org.apache.commons.io.filefilter.NotFileFilter;
 import org.apache.commons.io.filefilter.SuffixFileFilter;
 import org.apache.commons.lang3.StringUtils;
+import org.apache.commons.lang3.Strings;
 import org.apache.poi.ss.usermodel.Cell;
 import org.apache.poi.ss.usermodel.ClientAnchor;
 import org.apache.poi.ss.usermodel.CreationHelper;
@@ -195,7 +196,7 @@ public class MovieList {
 
             Row row = sheet.createRow(sheet.getLastRowNum() + 1);
             Cell nameCell = row.createCell(0);
-            nameCell.setCellValue(StringUtils.removeEnd(movieName, "." + extension));
+            nameCell.setCellValue(Strings.CS.removeEnd(movieName, "." + extension));
 
             // extract some audio/video information
             final SortedMap<String, SortedSet<String>> map;
@@ -209,7 +210,7 @@ public class MovieList {
             extCell.setCellValue(extension);
 
             Cell pathCell = row.createCell(3);
-            pathCell.setCellValue(StringUtils.removeStart(file.getAbsolutePath(), rootDirectory.getAbsolutePath() + "/"));
+            pathCell.setCellValue(Strings.CS.removeStart(file.getAbsolutePath(), rootDirectory.getAbsolutePath() + "/"));
 
             // try to find a matching image
             //populateFromIMDB(sheet, creationHelper, addPicture, movieName, extension, row);
@@ -232,7 +233,7 @@ public class MovieList {
     private static final File IMAGE_CACHE_DIR = new File("/tmp/images");
 
     private static void populateFromIMDB(Sheet sheet, CreationHelper creationHelper, BiFunction<byte[], Integer, Integer> addPicture, String movieName, String extension, Row row) throws IOException {
-        IMDB.Title title = IMDB.lookup(StringUtils.removeEnd(movieName, "." + extension));
+        IMDB.Title title = IMDB.lookup(Strings.CS.removeEnd(movieName, "." + extension));
         if(title != null && StringUtils.isNotBlank(title.getImage())) {
             Preconditions.checkState(IMAGE_CACHE_DIR.exists() || IMAGE_CACHE_DIR.mkdirs(),
                     "Failed to create directory %s", IMAGE_CACHE_DIR);

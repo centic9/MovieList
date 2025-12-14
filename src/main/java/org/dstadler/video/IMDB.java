@@ -3,7 +3,7 @@ package org.dstadler.video;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.google.common.base.Preconditions;
-import org.apache.commons.lang3.StringUtils;
+import org.apache.commons.lang3.Strings;
 import org.dstadler.commons.http5.HttpClientWrapper5;
 import org.dstadler.commons.logging.jdk.LoggerFactory;
 
@@ -46,7 +46,7 @@ public class IMDB {
         int start = result.indexOf('{');
         Preconditions.checkState(start > 0, "Had: %s", result);
 
-        String json = StringUtils.removeEnd(result.substring(start), ")");
+        String json = Strings.CS.removeEnd(result.substring(start), ")");
 
         ObjectMapper mapper = new ObjectMapper();
         JsonNode node = mapper.readTree(json);
