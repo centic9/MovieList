@@ -15,10 +15,10 @@ jar {
 
 dependencies {
     /*implementation 'commons-cli:commons-cli:1.11.0'*/
-	implementation 'org.apache.commons:commons-exec:1.5.0'
+	implementation 'org.apache.commons:commons-exec:1.6.0'
 
-    implementation 'org.apache.poi:poi:5.5.0'
-    implementation 'org.apache.poi:poi-ooxml:5.5.0'
+    implementation 'org.apache.poi:poi:5.5.1'
+    implementation 'org.apache.poi:poi-ooxml:5.5.1'
     /*implementation files('/tmp/poi-bin-5.2.2/lib/commons-collections4-4.4.jar')
     implementation files('/tmp/poi-bin-5.2.2/ooxml-lib/commons-compress-1.21.jar')
     implementation files('/tmp/poi-bin-5.2.2/ooxml-lib/xmlbeans-5.0.3.jar')
